@@ -7,3 +7,4 @@ const answers=[
 'Non devi capire tutto oggi.','Le timeline cambiano. Le persone importanti restano.','Qualunque cosa succeda, ci saremo.','Non tutte le partenze sono addii.','Puoi cambiare città senza perdere il tuo universo.'
 ];let bag=[];const result=document.getElementById('result');function draw(){if(!bag.length){bag=answers.map((_,i)=>i);for(let i=bag.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}}document.getElementById('answer').textContent='«'+answers[bag.pop()]+'»';result.classList.remove('hidden');result.scrollIntoView({behavior:'smooth',block:'nearest'})}document.getElementById('ask').addEventListener('click',draw);document.getElementById('again').addEventListener('click',draw);
 </script></body></html>
+ 
